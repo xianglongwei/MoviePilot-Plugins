@@ -105,5 +105,18 @@
             "v0.1.1": "修复 qBittorrent 限速调用参数错误，改用 MoviePilot 下载器适配器统一设置",
             "v0.1.0": "首版：定时扫描 qBittorrent 和 Transmission 已完成任务并设置可配置的单任务上传限速，默认 100 KB/s。"
         }
+    },
+    "JuYingCheckin": {
+        "name": "聚影每日签到",
+        "description": "使用聚影账号密码自动进行每日普通签到，支持手动签到和签到通知",
+        "labels": "聚影,签到,每日任务",
+        "version": "0.1.0",
+        "icon": "https://www.jying.top/static/vue/favicon.svg",
+        "author": "xianglongwei",
+        "level": 1,
+        "system_version": ">=3.0.0",
+        "history": {
+            "v0.1.0": "首版：按配置时间通过网页登录流程执行每日普通签到，支持手动签到与通知"
+        }
     }
 }
